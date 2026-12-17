@@ -1,0 +1,289 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: aliceblue;
+}
+
+.navbar {
+  height: 70px;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 35px;
+}
+
+.navbar h2 {
+  font-weight: normal;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar button {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 42px;
+  height: 42px;
+  background: gray;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-layout {
+  display: flex;
+  gap: 25px;
+  padding: 18px 15px;
+}
+
+.sidebar {
+  width: 85px;
+  min-height: calc(100vh - 105px);
+  background: #191919;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+.sidebar button {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 23px;
+}
+
+.sidebar span {
+  display: block;
+  font-size: 12px;
+}
+
+.sidebar .logout {
+  margin-top: auto;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.banner {
+  height: 280px;
+  background: linear-gradient(to right, #38200d, #b66a13, #061d30);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 35px;
+  text-align: right;
+}
+
+.banner h1 {
+  font-size: 30px;
+}
+
+.banner p {
+  font-size: 17px;
+}
+
+.banner-dots {
+  margin-top: 35px;
+  letter-spacing: 5px;
+}
+
+.filter-section {
+  background: white;
+  margin: 18px 0;
+  padding: 15px;
+  display: flex;
+  justify-content: flex-end;
+  box-shadow: 0 2px 8px lightgray;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown button {
+  width: 165px;
+  padding: 14px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 190px;
+  background: white;
+  box-shadow: 0 2px 8px gray;
+  z-index: 10;
+}
+
+.dropdown-menu p {
+  padding: 10px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.dropdown-menu p:hover {
+  background: lightgray;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 260px minmax(300px, 1fr) 280px;
+  gap: 15px;
+  align-items: start;
+}
+
+.profile-card {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px lightgray;
+}
+
+.profile-image {
+  height: 190px;
+  background: lightgray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 60px;
+}
+
+.profile-card h3 {
+  font-weight: normal;
+}
+
+.profile-card p {
+  color: gray;
+}
+
+.profile-card button {
+  width: 100%;
+  padding: 11px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.posts-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-card {
+  background: white;
+  padding: 20px;
+  box-shadow: 0 2px 8px lightgray;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.post-avatar {
+  width: 55px;
+  height: 55px;
+  background: lightgray;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.post-header p {
+  font-size: 14px;
+  color: gray;
+}
+
+.share-button {
+  background: white;
+  border: none;
+  cursor: pointer;
+}
+
+.post-image {
+  height: 260px;
+  margin-top: 20px;
+  background: lightgray;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: gray;
+}
+
+.right-section {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.news-card {
+  background: white;
+  box-shadow: 0 2px 8px lightgray;
+}
+
+.news-card h3 {
+  background: blue;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin: 0;
+  font-weight: normal;
+}
+
+.news-item {
+  padding: 10px 15px;
+}
+
+.news-item p {
+  font-size: 14px;
+}
+
+.news-item small {
+  color: gray;
+  padding-left: 15px;
+}
